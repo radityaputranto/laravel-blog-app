@@ -1,3 +1,6 @@
+@import './easy-data-table.css';
+@import './data-table-custom.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

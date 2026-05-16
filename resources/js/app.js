@@ -1,10 +1,15 @@
 import '../css/app.css';
 import './bootstrap';
+import 'sweetalert2/dist/sweetalert2.min.css';
+
 
 import { createInertiaApp } from '@inertiajs/vue3';
 import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
 import { createApp, h } from 'vue';
 import { ZiggyVue } from '../../vendor/tightenco/ziggy';
+import Vue3EasyDataTable from 'vue3-easy-data-table';
+import FloatingVue from 'floating-vue';
+import 'floating-vue/dist/style.css';
 
 const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
 
@@ -19,6 +24,8 @@ createInertiaApp({
         return createApp({ render: () => h(App, props) })
             .use(plugin)
             .use(ZiggyVue)
+            .use(FloatingVue)
+            .component('Vue3EasyDataTable', Vue3EasyDataTable)
             .mount(el);
     },
     progress: {

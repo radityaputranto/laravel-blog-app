@@ -1,0 +1,40 @@
+/* Pagination buttons styling */
+.custom-data-table .buttons-pagination {
+    column-gap: 8px;
+}
+
+.custom-data-table .buttons-pagination .item {
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.dark .custom-data-table .buttons-pagination .item {
+    border: 1px solid #374151;
+    background-color: #111827;
+}
+
+.custom-data-table .buttons-pagination .item.button.active {
+    background-color: #6366f1 !important;
+    border-color: #6366f1 !important;
+}
+
+/* Truncate Title logic */
+.truncate-container {
+    max-width: 100%;
+    position: relative;
+}
+
+.truncate-text {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.truncate-container:hover .truncate-text {
+    white-space: normal;
+    overflow: visible;
+    position: relative;
+    z-index: 10;
+}
